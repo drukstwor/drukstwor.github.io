@@ -86,7 +86,7 @@ def card_markup(data: dict[str, str]) -> str:
           data-image="{values["image"]}" data-link="{values["link"]}" data-olx-link="{values["olx_link"]}" tabindex="0">
           <div class="product-image">
             {badge}
-            <img src="{values["image"]}" alt="{values["name"]}" class="product-photo">
+            <img src="{values["image"]}" alt="{values["name"]}" class="product-photo" loading="lazy" decoding="async">
           </div>
           <div class="product-content">
             <div class="product-head">

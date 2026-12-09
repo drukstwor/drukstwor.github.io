@@ -4,7 +4,7 @@ const sellLink = "https://allegro.pl";
 
 function cardTemplate(product) {
   const image = product.image
-    ? `<img src="${product.image}" alt="${product.name}" class="product-photo">`
+    ? `<img src="${product.image}" alt="${product.name}" class="product-photo" loading="lazy" decoding="async">`
     : '<div class="product-figure"></div>';
   const olxLink = product.olxLink
     ? `<a class="buy-link" href="${product.olxLink}" target="_blank" rel="noopener noreferrer">KUP NA OLX</a>`
