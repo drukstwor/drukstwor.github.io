@@ -97,6 +97,7 @@ def card_markup(data: dict[str, str]) -> str:
             <div class="product-footer">
               <span class="product-category">{values["category"]}</span>
               <div class="product-actions">
+                <button class="details-link" type="button">ZOBACZ SZCZEGÓŁY</button>
                 <a class="buy-link" href="{values["link"]}" target="_blank" rel="noopener noreferrer">KUP NA ALLEGRO</a>
                 {olx_link}
               </div>

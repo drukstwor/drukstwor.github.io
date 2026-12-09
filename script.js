@@ -24,6 +24,7 @@ function cardTemplate(product) {
         <div class="product-footer">
           <span class="product-category">Produkt 3D</span>
           <div class="product-actions">
+            <button class="details-link" type="button">ZOBACZ SZCZEGÓŁY</button>
             <a class="buy-link" href="${product.link || sellLink}" target="_blank" rel="noopener noreferrer">KUP NA ALLEGRO</a>
             ${olxLink}
           </div>
